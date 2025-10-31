@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie-Man Legendary</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Butcherman&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Eater&display=swap" rel="stylesheet">
+
+    <style>
+        /* BODY & BACKGROUND */
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background: url("z1.webp") center/cover no-repeat fixed;
+            color: #ccff99;
+            font-family: 'Arial', sans-serif;
+            overflow-x: hidden;
+            animation: bgPulse 15s infinite alternate;
+        }
+        
+        @keyframes bgPulse {
+            0% {
+                filter: brightness(1);
+            }
+            50% {
+                filter: brightness(0.7);
+            }
+            100% {
+                filter: brightness(1);
+            }
+        }
+        /* HEADINGS */
+        
+        h1 {
+            font-family: 'Butcherman', cursive;
+            color: #4cff00;
+            font-size: 70px;
+            text-align: center;
+            text-shadow: 0 0 15px #00ff00, 0 0 30px #66ff33, 0 0 50px lime;
+            margin-top: 40px;
+            animation: glowPulse 2s infinite alternate;
+        }
+        
+        @keyframes glowPulse {
+            0% {
+                text-shadow: 0 0 15px #00ff00, 0 0 30px #66ff33;
+            }
+            100% {
+                text-shadow: 0 0 25px #00ff00, 0 0 50px #66ff33, 0 0 75px lime;
+            }
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            font-family: 'Nosifer', cursive;
+            text-shadow: 3px 3px 10px #aefcd0, 0 3px 15px #e0ffb3;
+            margin-bottom: 20px;
+        }
+        
+        h2 {
+            font-family: 'Creepster', cursive;
+            color: #b0ff66;
+            text-shadow: 0 0 10px #00ff33;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        ul {
+            font-size: 16px;
+            font-family: 'Nosifer', cursive;
+            line-height: 1.8;
+            padding-left: 20px;
+        }
+        
+        section {
+            border: 2px solid #b9df0d;
+            border-radius: 20px;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 900px;
+            background: rgba(0, 0, 0, 0.6);
+            box-shadow: 0 0 25px #4cff00;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        section:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 50px lime, 0 0 100px #ccff99;
+        }
+        /* BUTTON */
+        
+        .button {
+            display: inline-block;
+            margin: 30px auto;
+            padding: 1rem 2.5rem;
+            font-family: 'Nosifer', cursive;
+            font-size: 18px;
+            text-transform: uppercase;
+            text-align: center;
+            color: #ffffff;
+            background-color: rgba(44, 241, 14, 0.8);
+            border: 2px solid rgb(102, 145, 16);
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 0 15px lime;
+            transition: all 0.3s;
+        }
+        
+        .button:hover {
+            background-color: rgba(139, 0, 0, 0.5);
+            transform: scale(1.1) rotate(-2deg);
+            box-shadow: 0 0 30px lime, 0 0 50px #ccff99;
+        }
+        
+        .button-container {
+            text-align: center;
+        }
+        /* FOOTERS */
+        
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 25px;
+            border-top: 2px solid #aefcd0;
+            font-size: 30px;
+            font-family: 'Eater', cursive;
+            color: #00ff9f;
+            text-shadow: 0 0 10px #00ff9f;
+        }
+        
+        .footer1 {
+            background-color: black;
+            text-align: center;
+            padding: 15px;
+            border-top: 1px solid #f5fbf8;
+            font-size: 15px;
+            color: #4cff00;
+        }
+        /* LINK STYLING */
+        
+        a {
+            color: #ccff99;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            color: lime;
+        }
+        /* ANIMATED FLOATING ZOMBIE ELEMENTS */
+        
+        .floating {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+            background: url('zombie_icon.png') no-repeat center/contain;
+            animation: float 8s infinite ease-in-out;
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(15deg);
+            }
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+        }
+        /* RESPONSIVE */
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 50px;
+            }
+            section {
+                padding: 20px;
+                margin: 20px;
+            }
+            h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>ZOMBIE</h1>
+    <div class="section-title">ABOUT THE ZOMBIE</div>
+
+    <section>
+        <h2>1. Zombie Cells (Senescence)</h2>
+        <ul>
+            <li>Senescent cells are often called “zombie cells” — they have stopped dividing but remain alive, secreting damaging signals.</li>
+            <li>They release SASP factors — cytokines, proteases, growth signals — that can degrade and inflame tissue.</li>
+            <li>Accumulation is linked to chronic diseases: cancer, osteoarthritis, Alzheimer’s, fibrosis, and more.</li>
+            <li>Senescence also plays beneficial roles: wound healing, tumor suppression.</li>
+            <li>Scientists develop senolytic drugs to target these cells, improving healthspan.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>2. Zombie Matter in Physics & Metaphor</h2>
+        <ul>
+            <li>Zombie matter is metaphorical — anomalies that persist even after expected “death”.</li>
+            <li>Materials can “freeze” yet flow under certain conditions — hybrid bio-inorganic frameworks.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Microbial & Dormant Zombies</h2>
+        <ul>
+            <li>Microbes can enter dormant states — alive but inactive.</li>
+            <li>They survive extreme conditions and can “resurrect” after years or decades.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Causes & Mechanisms of Cellular Zombie-hood</h2>
+        <ul>
+            <li>Hayflick Limit: telomere shortening triggers senescence.</li>
+            <li>DNA damage, oxidative stress, and mitochondrial dysfunction push cells to zombie-state.</li>
+            <li>Key pathways: p53/p21 and p16^INK4a/Rb.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. Future & Therapeutic Strategies</h2>
+        <ul>
+            <li>Senolytics: selectively kill zombie cells.</li>
+            <li>Senomorphics: suppress harmful signals without killing cells.</li>
+            <li>Immune enhancement: NK cells, macrophages for clearance.</li>
+            <li>Gene therapy & RNA targeting for precision interventions.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Summary</h2>
+        <p>Zombie cells exist in the liminal space between life and death — nondividing but metabolically active. Their accumulation drives tissue degeneration and chronic disease, yet they also play protective roles. Research into senolytics, immune strategies,
+            and biomarkers is forging therapies for aging and degenerative conditions. In metaphorical physics or microbial realms, “zombie” ideas remind us: not everything dead stays silent.</p>
+    </section>
+
+    <div class="button-container">
+        <a href="https://en.wikipedia.org/wiki/Zombie" class="button">More</a>
+    </div>
+
+    <footer>☣ Beware the Living Dead Within ☣</footer>
+    <div class="footer1">18-10-2025 made due to unexpected thought during travelling...</div>
+
+</body>
+
+</html>
